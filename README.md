@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/BINAYAK-OP/LEETCODE/tree/master/1539-kth-missing-positive-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/BINAYAK-OP/LEETCODE/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/BINAYAK-OP/LEETCODE/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/BINAYAK-OP/LEETCODE/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/BINAYAK-OP/LEETCODE/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3875-construct-uniform-parity-array-i](https://github.com/BINAYAK-OP/LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0645-set-mismatch](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0645-set-mismatch) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/BINAYAK-OP/LEETCODE/tree/master/2183-count-array-pairs-divisible-by-k) |
 ## Math
 |  |
 | ------- |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/BINAYAK-OP/LEETCODE/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/BINAYAK-OP/LEETCODE/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/BINAYAK-OP/LEETCODE/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2235-add-two-integers](https://github.com/BINAYAK-OP/LEETCODE/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/BINAYAK-OP/LEETCODE/tree/master/2413-smallest-even-multiple) |
 | [3875-construct-uniform-parity-array-i](https://github.com/BINAYAK-OP/LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
@@ -215,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/BINAYAK-OP/LEETCODE/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/BINAYAK-OP/LEETCODE/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Sorting
 |  |
@@ -261,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/BINAYAK-OP/LEETCODE/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2413-smallest-even-multiple](https://github.com/BINAYAK-OP/LEETCODE/tree/master/2413-smallest-even-multiple) |
 ## Matrix
 |  |
@@ -580,4 +585,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0547-number-of-provinces) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/BINAYAK-OP/LEETCODE/tree/master/2183-count-array-pairs-divisible-by-k) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/BINAYAK-OP/LEETCODE/tree/master/2183-count-array-pairs-divisible-by-k) |
 <!---LeetCode Topics End-->
