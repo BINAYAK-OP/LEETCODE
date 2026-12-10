@@ -4,7 +4,7 @@ class Solution {
         generate(n,0,0,"",ans);
         return ans;
     }
-    public void generate(int n,int l,int r,String s,List<String> ans)
+    void generate(int n,int l,int r,String s,List<String>ans)
     {
         if(r==n)
         {
@@ -12,8 +12,8 @@ class Solution {
             return;
         }
         if(l<n)
-        generate(n,l+1,r,s+"(",ans);
+        generate(n,l+1,r,s+'(',ans);
         if(r<l)
-        generate(n,l,r+1,s+")",ans);
+         generate(n,l,r+1,s+')',ans);
     }
 }
