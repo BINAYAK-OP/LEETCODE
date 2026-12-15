@@ -1,20 +1,18 @@
 class Solution {
     public List<List<Integer>> subsets(int[] nums) {
-        List<List<Integer>> arr= new ArrayList<>();
-        back(nums,0,new ArrayList<>(),arr);
-        return arr;
-    }
-    public void back(int[] nums,int idx,List<Integer>brr,List<List<Integer>> arr)
-    {
-        if(idx==nums.length)
+        List<List<Integer>> ans=new ArrayList<>();
+        int n=nums.length;
+        int m=(1<<n);
+        for(int i=0;i<m;i++)
         {
-        arr.add(new ArrayList<>(brr));
-        return;
-        }
-        brr.add(nums[idx]);
-        back(nums,idx+1,brr,arr);
-        brr.remove(brr.size()-1);
-        back(nums,idx+1,brr,arr);
-
+            List<Integer> a=new ArrayList<>();
+            for(int j=0;j<n;j++)
+            {
+                if((i>>j)%2 ==1)
+                a.add(nums[j]);
+            }       
+            ans.add(a);
+        } 
+        return ans;
     }
 }
