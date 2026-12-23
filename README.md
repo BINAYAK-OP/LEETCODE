@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0287-find-the-duplicate-number) |
+| [0338-counting-bits](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0342-power-of-four) |
 | [0461-hamming-distance](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0461-hamming-distance) |
 | [0645-set-mismatch](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0645-set-mismatch) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0338-counting-bits](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0338-counting-bits) |
 ## String Matching
 |  |
 | ------- |
