@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0231-power-of-two) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -621,4 +623,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/BINAYAK-OP/LEETCODE/tree/master/2183-count-array-pairs-divisible-by-k) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
