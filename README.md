@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0704-binary-search) |
+| [0746-min-cost-climbing-stairs](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0861-score-after-flipping-matrix](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0861-score-after-flipping-matrix) |
 | [0867-transpose-matrix](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0867-transpose-matrix) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0338-counting-bits) |
+| [0746-min-cost-climbing-stairs](https://github.com/BINAYAK-OP/LEETCODE/tree/master/0746-min-cost-climbing-stairs) |
 ## String Matching
 |  |
 | ------- |
